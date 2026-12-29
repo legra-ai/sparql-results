@@ -1,0 +1,5 @@
+@prefix artgov: <https://ekgf.org/ontology/artifact-governance#> .
+
+# Family "SPARQL", described in https://github.com/legra-ai/.github/blob/main/.grapharch/families.ttl
+<https://github.com/legra-ai/sparql-results> a artgov:Repository ;
+    artgov:inFamily <urn:uuid:9e359541-8762-4fb8-b814-a6957f38c53f> .
